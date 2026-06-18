@@ -1,0 +1,18 @@
+# Node / Playwright (dev-only test harness lives in .dist)
+node_modules/
+.dist/node_modules/
+.dist/package-lock.json
+
+# generated / transient artifacts
+.dist/problems.json
+.dist/*.png
+# ...but keep the showcase screenshots used by the README
+!.dist/v3-home-dark.png
+!.dist/v3-home-light.png
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+
+CLAUDE.md

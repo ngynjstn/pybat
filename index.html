@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PyBat — Python practice that sticks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <!-- CodeMirror 5: classic browser global, no modules — works from file:// or any server. -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/material-darker.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="topbar">
+    <a href="#/" id="brand-link">
+      <span id="brand-name">PyBat</span>
+      <span id="brand-sub">code practice</span>
+    </a>
+    <nav id="topbar-right">
+      <a class="navlink" href="#/" data-route="home">Practice</a>
+      <a class="navlink" href="#/review" data-route="review" id="nav-review">Review</a>
+      <a class="navlink" href="#/mastery" data-route="mastery">Mastery</a>
+      <a class="navlink" href="#/help" data-route="help">Help</a>
+      <span id="progress-pill">solved <b id="solved-count">0</b></span>
+      <button id="theme-toggle" title="Toggle light / dark" aria-label="Toggle theme">🌙</button>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div id="hero-overlay">
+      <h1>Practice Python that actually sticks.</h1>
+      <p>Solve, then revisit on a spaced schedule. Fundamentals, generative-AI building blocks, and real debugging — run live in your browser.</p>
+    </div>
+  </section>
+
+  <main id="main"></main>
+
+  <footer id="footer">
+    PyBat — a CodingBat-style practice site with spaced repetition. Python runs in your browser via
+    <a href="https://pyodide.org" target="_blank" rel="noopener">Pyodide</a>. Progress is stored locally.
+  </footer>
+
+  <!-- All deps are classic scripts exposing browser globals (CodeMirror, THREE). The app
+       degrades gracefully if any fail to load. No ES modules → no MIME/CORS constraints. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="problems.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
